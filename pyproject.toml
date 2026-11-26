@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evolution-concept-mcp"
+version = "1.0.0"
+description = "MCP-сервер «Концепция развития Владлена В.К.» — доступ ИИ-ассистентов к полному тексту книги (RU+EN) через поиск и чтение."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vladlen V.K.", email = "wladlenvk-crypto@users.noreply.github.com" }]
+keywords = ["mcp", "model-context-protocol", "evolution", "philosophy", "vladlen-vk"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "fastmcp>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/"
+Repository = "https://github.com/wladlenvk-crypto/evolution-concept-mcp"
+
+[project.scripts]
+evolution-concept-mcp = "server:main"
+
+[tool.setuptools]
+packages = ["evolution_concept_mcp"]
+
+[tool.setuptools.package-data]
+evolution_concept_mcp = ["data/*.txt", "data/*.json"]

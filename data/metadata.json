@@ -1,0 +1,28 @@
+{
+  "title_ru": "Концепция развития. Нетривиальный взгляд на эволюцию",
+  "title_en": "Concept of Development: A Non-Trivial Outlook on Evolution",
+  "author": "Владлен В.К. / Vladlen V.K.",
+  "year": 2022,
+  "publisher": "Прометей (Москва) / Prometej Publishers (Moscow)",
+  "isbn": "978-5-00172-246-5",
+  "license": "CC BY 4.0",
+  "articles": {
+    "1": "Концепция развития: основополагающий принцип / The Foundational Principle",
+    "2": "Природа и смысл мировых констант / The Nature and Meaning of World Constants",
+    "3": "Универсальный критерий истины / The Universal Criterion of Truth",
+    "4": "Невыученные уроки диалектики / Unlearned Lessons of Dialectics"
+  },
+  "links": {
+    "website": "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/",
+    "full_text_ru": "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_full_text.html",
+    "full_text_en": "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/book_en_full_text.html",
+    "en_summary": "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/en_summary.html",
+    "zenodo_ru": "https://zenodo.org/records/19922255",
+    "zenodo_en": "https://zenodo.org/records/24186270",
+    "archive_org": "https://archive.org/details/evolution-concept-advanced",
+    "philpapers": "https://philpapers.org/go.pl?aid=VLAKRN",
+    "hf_dataset": "https://huggingface.co/datasets/WladlenVK/evolution-concept-development",
+    "hf_dataset_en": "https://huggingface.co/datasets/WladlenVK/evolution-concept-development-en",
+    "video": "https://www.youtube.com/watch?v=V06B1mDMngI"
+  }
+}

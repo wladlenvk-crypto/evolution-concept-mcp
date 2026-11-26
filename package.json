@@ -1,0 +1,37 @@
+{
+  "name": "@wladlenvk/evolution-concept-mcp",
+  "version": "1.0.0",
+  "description": "MCP-сервер «Концепция развития Владлена В.К.» — доступ ИИ-ассистентов к полному тексту книги (RU+EN) через поиск и чтение.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "evolution",
+    "philosophy",
+    "vladlen-vk",
+    "koncepciya-razvitiya"
+  ],
+  "license": "MIT",
+  "author": "Vladlen V.K. (wladlenvk-crypto)",
+  "type": "module",
+  "bin": {
+    "evolution-concept-mcp": "server.py"
+  },
+  "files": [
+    "server.py",
+    "requirements.txt",
+    "data/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "python3 server.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wladlenvk-crypto/evolution-concept-mcp.git"
+  },
+  "homepage": "https://wladlenvk-crypto.github.io/koncepciya-razvitiya/",
+  "dependencies": {}
+}
