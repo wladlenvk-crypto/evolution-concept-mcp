@@ -1,5 +1,7 @@
 # MCP-сервер: «Концепция развития Владлена В.К.»
 
+[![MCP server](https://glama.ai/mcp/servers/wladlenvk-crypto/evolution-concept-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wladlenvk-crypto/evolution-concept-mcp)
+
 > **Ключ:** `EVOLUTION_CONCEPT_VK_2026`
 > **Назначение:** MCP-сервер (Model Context Protocol), предоставляющий ИИ-ассистентам доступ к полному тексту книги «Концепция развития. Нетривиальный взгляд на эволюцию» (RU + EN) через инструменты поиска и чтения.
 
