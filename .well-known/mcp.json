@@ -1,0 +1,33 @@
+{
+  "name": "evolution-concept-mcp",
+  "description": "MCP server providing AI assistants access to the full text of the book 'Concept of Development: A Non-Trivial Outlook on Evolution' by Vladlen V.K. (RU+EN) via search and reading tools.",
+  "version": "1.0.0",
+  "command": "python",
+  "args": [
+    "-m",
+    "evolution_concept_mcp"
+  ],
+  "env": {},
+  "tools": [
+    {
+      "name": "search_book",
+      "description": "Full-text search across the book (RU/EN), returns relevant fragments."
+    },
+    {
+      "name": "get_article",
+      "description": "Get the full text of an article (1-4) in the selected language."
+    },
+    {
+      "name": "get_summary",
+      "description": "Brief summary of the concept (RU/EN)."
+    },
+    {
+      "name": "get_links",
+      "description": "Free-access links to the book."
+    },
+    {
+      "name": "get_metadata",
+      "description": "Book metadata (author, ISBN, license, structure)."
+    }
+  ]
+}
